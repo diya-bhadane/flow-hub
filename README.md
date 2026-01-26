@@ -3,6 +3,7 @@
 FlowHub is a **personal productivity & life management web application** designed to help users organize tasks, manage priorities, and visualize progress in a simple and intuitive way.
 
 🔗 **Live Demo:** [https://stately-malasada-b2a95a.netlify.app/](https://stately-malasada-b2a95a.netlify.app/)
+🔗 **Video Demo:** [https://youtu.be/7nV0ue_1G6w](https://youtu.be/7nV0ue_1G6w)
 
 ---
 
